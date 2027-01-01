@@ -1,0 +1,13 @@
+{
+  "schema": "osw.energy.learning/0.1",
+  "classification": "fictional",
+  "average_power_kw": 0.5,
+  "duration_h": 12,
+  "delivered_energy_kwh": 6,
+  "startup_peak_kw": null,
+  "battery_nominal_kwh": null,
+  "inverter_power_kw": null,
+  "status": "HOLD",
+  "authority_granted": "none",
+  "equipment_operation": false
+}
