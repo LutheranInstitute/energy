@@ -16,4 +16,4 @@ Resilient electricity for cooling, safe-water services, monitoring and education
 - [National Renewable Energy Laboratory: technology tips](https://www.nrel.gov/docs/fy24osti/90582.pdf)
 - [Generator safety, CPSC](https://www.cpsc.gov/Safety-Education/Safety-Guides/Carbon-Monoxide-Home/Generators-and-Engine-Driven-Tools)
 
-Public for inspection; license for original material pending. Do not copy designs into a physical installation without site-specific professional review and permits. #opensourceware
+Public for inspection; license for original material (approved by Yael in chat, 2027-01-01 13:54 CST («Todo»)): [CC BY 4.0](LICENSE) for docs, specifications, templates and fictional examples; no code here (original code added later: MIT); no third-party manuals redistributed. Do not copy designs into a physical installation without site-specific professional review and permits. #opensourceware

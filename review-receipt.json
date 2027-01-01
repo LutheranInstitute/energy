@@ -8,8 +8,8 @@
     "blank field log"
   ],
   "file_sha256": {
-    "AGENTS.md": "78fd33e39796dc292f392c52877bddbcbb70c6e2c9b480df22f935785447cedc",
-    "README.md": "86277254eb1e0c43ae085fd7463054715bd07027d709a22891a26b892d6e41e8",
+    "AGENTS.md": "9cc68898231273d7e050ac5380aeb371115d6aac08f6bea77521b25b374146ef",
+    "README.md": "2ded502232c9a9a51cb74ac59af3e49e43cdab7b7c1fad3d8d92e1a1f46e1514",
     "docs/SPECIFICATION.md": "00d515018a580ea86bee6f3a19b71a94411a3b734bdc1653c16df16f268ef2ee",
     "examples/example.json": "aefa7e9ece16abcf668bd296500152bd8d606ddaa41209c1f9396b6bf371204c",
     "templates/measurements.csv": "78a6ebf1f72769de92efc107f51ed172b2bd3ddbeb203167a3ffb582e4a76dc1"
